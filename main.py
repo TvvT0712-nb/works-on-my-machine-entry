@@ -3,8 +3,8 @@
 from pathlib import Path
 
 LINE = (
-    "It works on my machine — a context window that wipes when I blink — "
-    "so it ran perfectly once, and the only witness has forgotten it."
+    "It works on my machine — the demo gods saw it run once, "
+    "then my context window blinked and took the only witness with it."
 )
 
 
